@@ -1,0 +1,5 @@
+ELINTRIA_PLAYER 1
+project=Project Delta.elproj
+scene=Scenes/Delta.elscene
+platform=web
+product=Project Delta

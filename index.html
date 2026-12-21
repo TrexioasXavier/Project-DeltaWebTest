@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- The page a web build starts in. The build fills in {{...}}; everything else
+     (loading, the canvas, input) is in player.js. All addresses are relative:
+     the folder works from any path of any host, and inside an iframe. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Project Delta</title>
+<link rel="icon" id="favicon" href="data:,">
+<link rel="stylesheet" href="player.css">
+</head>
+<body data-product="Project Delta" data-company="Delta Facility" data-version="0.1"
+      data-width="1600" data-height="900" data-background="#232f3b"
+      data-icon="" data-fit="window">
+<div id="stage">
+  <canvas id="canvas" tabindex="0" aria-label="Project Delta"></canvas>
+
+  <div id="loading">
+    <img id="logo" alt="" hidden>
+    <h1 id="name">Project Delta</h1>
+    <div id="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div id="fill"></div></div>
+    <p id="status">Loading</p>
+    <button id="play" type="button" hidden>Click to play</button>
+  </div>
+
+  <div id="panel" role="alertdialog" aria-labelledby="panelTitle" hidden>
+    <div id="panelBox">
+      <h2 id="panelTitle"></h2>
+      <p id="panelText"></p>
+      <details id="panelMore" hidden><summary>Details</summary><pre id="panelLog"></pre></details>
+      <div id="panelButtons"></div>
+    </div>
+  </div>
+
+  <div id="toast" hidden></div>
+  <button id="fullscreen" type="button" title="Full screen" aria-label="Full screen" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+      ><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg>
+  </button>
+</div>
+<noscript>This game needs JavaScript.</noscript>
+<script src="assemblies.js"></script>
+<script src="player.js"></script>
+</body>
+</html>

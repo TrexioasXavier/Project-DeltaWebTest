@@ -1,0 +1,12 @@
+{
+  "plugins": [
+    {
+      "name": "HalfLifeBSP",
+      "enabled": true
+    },
+    {
+      "name": "ProBuilder",
+      "enabled": true
+    }
+  ]
+}

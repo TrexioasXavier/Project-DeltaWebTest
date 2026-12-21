@@ -1,0 +1,12 @@
+{
+  "name": "ProBuilder",
+  "displayName": "ProBuilder",
+  "version": "3.0.0",
+  "author": "Elintria",
+  "description": "Three workspaces. Map Editing: build and texture level geometry in the Scene view as Unity's ProBuilder does - shapes, Object/Vertex/Edge/Face modes, extrude, delete, flip, subdivide, weld, merge, per-face materials and UV tiling; any primitive or model can be ProBuilderized. Characters & Rigging: creatures from templates, a 60-entry gallery or plain words, in blocky, low-poly, mid, high, hero or voxel quality and realistic, cartoon, fantasy, robot or retro looks; body types; detailed faces with blend shapes (blink, smile, vowels); clothing, armour and hair; texture atlases with patterns and material presets; sculpt and texture-paint brushes, booleans, curves, reference images and checkpoints; skeletons, weights, 35 generated clips, a dopesheet, Animator set-up, IK, ragdolls, swinging hair, prefabs; previews, validation, glTF/OBJ/FBX export and import with auto-rigging. Weapons: generate and adjust swords, axes, maces, spears, shields, grenades, bows, guns, launchers, wands and their projectiles, with the Standard weapon components set from their stats. Every tool is also an AI bridge command (probuilder.help).",
+  "website": "https://github.com/Trexioas/ElintriaGameEngine",
+  "readme": "README.md",
+  "editorFeature": "probuilder",
+
+  "csharp": ["csharp"]
+}

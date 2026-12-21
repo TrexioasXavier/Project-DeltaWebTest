@@ -1,0 +1,6 @@
+# Elintria asset database (written by the editor): import settings and moved assets.
+0f655313a2899e3fa9156b0596cdd317	Assets/RegularDudeModel/RegularDudeModel.obj	model	scale2rotation0,0,0	Assets/RegularDudeModel/tripo_pbr_model_5776f912-b720-4017-aeaf-becb559455fa_meshopt.obj
+db71e32b3b2244928b9bc05f49e4b82a	Assets/Textures/Delta/npc_palette.png	texture	filterpointwrapclampmipmapsfalsemaxSize8192	
+302ea8d0818a4f4e996e28ebdfb37744	Assets/Textures/Delta/npc_palette2.png	texture	filterpointwrapclampmipmapsfalsemaxSize8192	
+b679af3bf11e5a936e551febf7e6f627	Assets/Textures/People/meshy_dude.png	texture	filterbilinearwrapclampmipmapsfalsemaxSize8192	
+f5db046f23460a0b0f6340fb0489afcd	RegularDude.fbx	model	scale1rotation0,0,0	tripo_pbr_model_04d25ba5-f8b0-4602-8e0b-b1e30f27016f_meshopt.fbx

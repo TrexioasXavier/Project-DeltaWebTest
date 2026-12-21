@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\trexi\\Desktop\\Project Delta\\Plugins\\HalfLifeBSP\\csharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C2E9A41-5B3D-4E88-9A17-2F6C0D4B8E11}|ElintriaScriptsManaged.csproj|c:\\users\\trexi\\desktop\\project delta\\plugins\\halflifebsp\\csharp\\bspcommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2E9A41-5B3D-4E88-9A17-2F6C0D4B8E11}|ElintriaScriptsManaged.csproj|solutionrelative:bspcommon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C2E9A41-5B3D-4E88-9A17-2F6C0D4B8E11}|ElintriaScriptsManaged.csproj|c:\\users\\trexi\\desktop\\project delta\\plugins\\halflifebsp\\csharp\\bspcollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C2E9A41-5B3D-4E88-9A17-2F6C0D4B8E11}|ElintriaScriptsManaged.csproj|solutionrelative:bspcollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BspCommon.cs",
+              "DocumentMoniker": "C:\\Users\\trexi\\Desktop\\Project Delta\\Plugins\\HalfLifeBSP\\csharp\\BspCommon.cs",
+              "RelativeDocumentMoniker": "BspCommon.cs",
+              "ToolTip": "C:\\Users\\trexi\\Desktop\\Project Delta\\Plugins\\HalfLifeBSP\\csharp\\BspCommon.cs",
+              "RelativeToolTip": "BspCommon.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAswMUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T04:19:51.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BspCollision.cs",
+              "DocumentMoniker": "C:\\Users\\trexi\\Desktop\\Project Delta\\Plugins\\HalfLifeBSP\\csharp\\BspCollision.cs",
+              "RelativeDocumentMoniker": "BspCollision.cs",
+              "ToolTip": "C:\\Users\\trexi\\Desktop\\Project Delta\\Plugins\\HalfLifeBSP\\csharp\\BspCollision.cs",
+              "RelativeToolTip": "BspCollision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T04:19:50.525Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
