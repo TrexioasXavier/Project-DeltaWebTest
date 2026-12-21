@@ -1,3 +1,6 @@
-# Auto detect text files and perform LF normalization
+# Disable automatic line-ending conversion for game files
 * text=auto
-Game.econtent filter=lfs diff=lfs merge=lfs -text
+game/** -text
+
+# Store the main game archive using Git LFS
+game/Game.econtent filter=lfs diff=lfs merge=lfs -text
